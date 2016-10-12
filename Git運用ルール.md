@@ -8,8 +8,8 @@
 ![コミット](https://github.com/FARobocon/robo/wiki/images/commit.png)  
 
 ### リモートのmasterへのpull request
-5. ここからはリモート上のmasterにマージする。そのためにはpull requestによって、masterに取り込み依頼をする  
-マージを選択  
+5. ここからはリモート上のmasterにマージする。そのためにはpull requestによって、masterに取り込み依頼をする。  
+Compare & pull requestを選択  
 ![pullリクエスト](https://github.com/FARobocon/robo/wiki/images/marge1.png)
 pull requestを選択  
 ![pullリクエスト2](https://github.com/FARobocon/robo/wiki/images/pull_request.png)
