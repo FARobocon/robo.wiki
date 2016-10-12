@@ -1,27 +1,6 @@
-### ブランチ作成～ブランチ上での開発まで
-1. masterブランチから説明的な名前を付けたブランチを切る  
-![ブランチを切る](https://github.com/FARobocon/robo/wiki/images/branch.png)
-2. ローカルでリポジトリをクローンする。クローンするとmasterのブランチになっているため、checkoutでブランチを切り替える  
-![チェックアウト](https://github.com/FARobocon/robo/wiki/images/checkout.png)
-3. ブランチ上で開発を行う  
-4. 開発が終わったら、作成したブランチにローカルでcommitし、サーバー上の同名ブランチにpushする。  
-![コミット](https://github.com/FARobocon/robo/wiki/images/commit.png)  
+## 方針
+* masterブランチは（ベースバージョン以降）常にリリース可能=動作する状態とする
+* 新機能を実装するときは開発用ブランチを作成する。新機能がリリース可能になると、masterとマージを行う
 
-### リモートのmasterへのpull request
-5. ここからはリモート上のmasterにマージする。そのためにはpull requestによって、masterに取り込み依頼をする。  
-Compare & pull requestを選択  
-![pullリクエスト](https://github.com/FARobocon/robo/wiki/images/marge1.png)
-Create pull requestを選択  
-![pullリクエスト2](https://github.com/FARobocon/robo/wiki/images/pull_request.png)
-
-### リモートのmasterにマージ
-6. ブランチから依頼されたpull requestの内容をmasterに取り込む。  
-Merge pull request を選択  
-![マージ](https://github.com/FARobocon/robo/wiki/images/marge_pull_request.png)
-Confirm merge を選択  
-![マージの確定](https://github.com/FARobocon/robo/wiki/images/marge_pull_request.png)
-7. これでbranchの改造はmasterにマージされたので、不要となったbranchは削除する  
-branchesを選択  
-![ブランチの削除1](https://github.com/FARobocon/robo/wiki/images/delete_branch1.png)
-ごみ箱を選択  
-![ブランチの削除2](https://github.com/FARobocon/robo/wiki/images/delete_branch2.png)
+## 手順
+[[Githubによる開発手順]]を参照
