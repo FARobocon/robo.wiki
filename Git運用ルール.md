@@ -4,7 +4,7 @@
 2. ローカルでリポジトリをクローンする。クローンするとmasterのブランチになっているため、checkoutでブランチを切り替える  
 ![チェックアウト](https://github.com/FARobocon/robo/wiki/images/checkout.png)
 3. ブランチ上で開発を行う  
-4. 開発が終わったら、作成したブランチにローカルでcommitし、サーバー上の同名ブランチにpushする。
+4. 開発が終わったら、作成したブランチにローカルでcommitし、サーバー上の同名ブランチにpushする。  
 ![コミット](https://github.com/FARobocon/robo/wiki/images/commit.png)  
 
 ### リモートのmasterへのpull request
