@@ -1,9 +1,9 @@
 ## Githubによる開発手順
 
 ### ◆ブランチ作成～ブランチ上での開発まで
-1. masterブランチから説明的な名前を付けたブランチを切る  
+1. Githubのリポジトリトップ画面から、branchを選択し下図のように説明的な名前を付けたブランチを切る  
 ![ブランチを切る](https://github.com/FARobocon/robo/wiki/images/branch.png)
-2. ローカルでリポジトリをクローンする。クローンするとmasterのブランチになっているため、checkoutでブランチを切り替える  
+2. ローカルでリポジトリをクローンする。クローンするとmasterのブランチになっているため、checkoutでブランチを切り替える（下図）  
 ![チェックアウト](https://github.com/FARobocon/robo/wiki/images/checkout.png)
 3. ブランチ上で開発を行う  
 4. 開発が終わったら、作成したブランチにローカルでcommitし、サーバー上の同名ブランチにpushする。  
@@ -11,14 +11,14 @@
 
 ### ◆リモートのmasterへのpull request
 5. ここからはリモート上のmasterにマージする。そのためにはpull requestによって、masterに取り込み依頼をする。  
-Compare & pull requestを選択  
+リポジトリトップ画面に表示される Compare & pull request を選択  
 ![pullリクエスト](https://github.com/FARobocon/robo/wiki/images/marge1.png)
 Create pull requestを選択  
 ![pullリクエスト2](https://github.com/FARobocon/robo/wiki/images/pull_request.png)
 
 ### ◆リモートのmasterにマージ
 6. ブランチから依頼されたpull requestの内容をmasterに取り込む。  
-Merge pull request を選択  
+Pull request画面から、Merge pull request を選択  
 ![マージ](https://github.com/FARobocon/robo/wiki/images/marge_pull_request.png)
 Confirm merge を選択  
 ![マージの確定](https://github.com/FARobocon/robo/wiki/images/marge_pull_request.png)
