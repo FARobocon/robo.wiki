@@ -1,7 +1,7 @@
 ## Githubによる開発手順
 
 ### ◆ブランチ作成～ブランチ上での開発まで
-1. Githubのリポジトリトップ画面から、branchを選択し下図のように説明的な名前を付けたブランチを切る  
+1. Githubのリポジトリトップ画面から、下図のように説明的な名前を付けたブランチを作成する  
 ![ブランチを切る](https://github.com/FARobocon/robo/wiki/images/branch.png)
 2. ローカルでリポジトリをクローンする。クローンするとmasterのブランチになっているため、checkoutでブランチを切り替える（下図）  
 ![チェックアウト](https://github.com/FARobocon/robo/wiki/images/checkout.png)
